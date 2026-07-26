@@ -1914,3 +1914,93 @@ td>p:nth-child(2) {
 
 
 }
+
+.zoomable-image {
+    cursor: pointer;
+}
+
+.image-zoom-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    width: 100dvw;
+    height: 100dvh;
+    z-index: 100000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--container-margin);
+    background-color: rgba(0, 0, 0, 0.9);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--transition-speed);
+    padding: var(--container-margin);
+    box-sizing: border-box;
+    border-radius: 0;
+    margin: 0;
+}
+
+.image-zoom-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.image-zoom-preview {
+    max-width: min(95vw, 1600px);
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    -webkit-user-drag: none;
+}
+
+.image-zoom-close {
+    position: absolute;
+    top: var(--container-margin);
+    right: var(--container-margin);
+    border: none;
+    margin-left: auto !important;
+    padding: var(--button-padding-vertical);
+    margin-bottom: 0px !important;
+    margin-top: 0px !important;
+    margin-right: 0px !important;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    transition: background-color var(--transition-speed);
+}
+
+.image-zoom-close:hover {
+    filter: brightness(100%);
+    background-color: var(--dark-hover-background-color) !important;
+}
+
+.image-zoom-close:active {
+    filter: brightness(100%);
+    background-color: var(--dark-click-background-color) !important;
+}
+
+.image-zoom-close>img {
+    height: 30px !important;
+    width: 30px !important;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+
+}
+
+.image-zoom-caption {
+    color: white;
+    text-align: center;
+    max-width: min(95vw, 1000px);
+    min-height: 1.5em;
+}
