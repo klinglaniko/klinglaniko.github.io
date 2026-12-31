@@ -37,9 +37,15 @@
     <div class="main-scroll-area">
         <div class="main-content">
             <div class="align-center">
+                <style>
+                    @media (max-width: 800px) {
+                        .price-columns { grid-template-columns: 1fr !important; justify-items: center; }
+                        .price-columns table { width: 100%; }
+                    }
+                </style>
                 <h3>Preisliste ab 1. Jänner 2027</h3>
                 <p>Alle Preise sind Ab-Preise. Der Endpreis hängt von Größe, Fell und Verhalten Ihres Hundes ab und wird auf 5 € gerundet.</p>
-                <div class="direction-on-size align-center with-gap" style="margin-bottom: var(--page-padding); display: grid; grid-template-columns: auto auto; align-items: start; justify-content: center; column-gap: 24px;">
+                <div class="direction-on-size align-center with-gap price-columns" style="margin-bottom: var(--page-padding); display: grid; grid-template-columns: auto auto; align-items: start; justify-content: center; column-gap: 24px;">
                     <div style="align-self: start;">
                         <h3 style="margin: 0; line-height: 1.2;">Volles Programm</h3>
                         <p style="margin: 0;">Baden, Föhnen, Scheren/Bürsten, Ohrenpflege, Krallen & Ballen</p>
