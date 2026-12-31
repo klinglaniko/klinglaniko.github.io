@@ -40,7 +40,9 @@
                 <style>
                     @media (max-width: 800px) {
                         .price-columns { grid-template-columns: 1fr !important; justify-items: center; }
-                        .price-columns table { width: 100%; }
+                        .price-columns > div { width: 100%; min-width: 0; }
+                        .price-columns table { display: table; width: 100%; white-space: normal; overflow-x: visible; }
+                        .price-columns td { white-space: normal; }
                     }
                 </style>
                 <h3>Preisliste ab 1. Jänner 2027</h3>
