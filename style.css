@@ -902,9 +902,9 @@ button.owl-prev:active {
 a.arrow-container>.circle {
     margin-left: auto;
     margin-right: auto;
-    width: 60px;
-    height: 60px;
-    translate: 0px -5px;
+    width: 50px;
+    height: 50px;
+    translate: 0px 0px;
     border-radius: 50%;
     background-color: transparent;
     transition: background-color var(--transition-speed);
@@ -1456,6 +1456,15 @@ button.owl-prev {
     align-self: flex-end;
 }
 
+.price-table-section {
+    display: grid;
+    width: fit-content;
+}
+
+.price-table-section > p {
+    contain: inline-size;
+}
+
 button.owl-next {
     right: 0px;
     margin-right: -16.46px;
@@ -1473,6 +1482,11 @@ button.owl-next {
     font-size: medium !important;
     background-color: var(--surface-low-color);
     padding: var(--button-padding);
+
+}
+
+.table:nth-child(2){
+        text-wrap: nowrap;
 }
 
 td>p:nth-child(1) {
@@ -1765,7 +1779,7 @@ td>p:nth-child(2) {
                 table {
                     display: block;
                     overflow-x: auto;
-                    white-space: nowrap;
+                 
                     width: calc(100vw - var(--page-padding)*2 + 15px);
                     ;
                 }
